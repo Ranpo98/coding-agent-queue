@@ -1,0 +1,9 @@
+[
+  "not generated", "unresolved", "rejected", "not done", "not_done", "not resolved", "not completed",
+  "no output generated", "could not generate", "unable to generate", "failed to generate", "still not generated",
+  "could not write", "unable to write", "cannot write", "failed to write", "write failed",
+  "could not read", "unable to read", "cannot read", "couldn't read", "failed to read", "read failed", "read rejected",
+  "could not complete", "couldn't complete", "cannot complete", "can't complete", "unable to complete",
+  "could not finish", "unable to finish", "did not complete", "failed to complete", "could not be done",
+  "could not access", "cannot access", "access denied", "permission denied", "task failed"
+]
