@@ -2,7 +2,7 @@
 
 A supervisor for a small queue of coding agents on one machine. Driven by a host program, it schedules a few Codex workers, applies fixed rule checks to each result (exit code, result file, failure phrases, unchanged requirement file), and decides what happens next. In this repository it is exercised with scripted fake workers, not with a real Codex worker.
 
-I built it to run coding agents in my own research work, with the help of AI coding assistants.
+I built it to run coding agents in my own work, with the help of AI coding assistants.
 
 ## What is in this repository
 
