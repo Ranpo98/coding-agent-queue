@@ -39,13 +39,15 @@ Windows
 py -3 scripts/run_all.py
 ```
 
-Linux
+macOS / Linux
 
 ```bash
 python3 scripts/run_all.py
 ```
 
-On Debian or Ubuntu, `python3 -m venv` needs the `python3-venv` package.
+If the default Python is older than 3.10, name a newer one, for example `py -3.11` on Windows or `python3.11` on macOS and Linux.
+
+On Debian or Ubuntu, `python3 -m venv` needs the `python3-venv` package. If a run failed before that package was installed, delete the `.venv` folder and run the command again.
 
 Installing the requirements (pytest) may contact a package index. The tests and the demo need no model, API key, or internet access.
 
